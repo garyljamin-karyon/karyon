@@ -1,0 +1,7 @@
+/* ============================================================
+   KARYON.BIO DESIGN SYSTEM — root entry point
+   Link this single file to pull in the design system's
+   foundations (color + type tokens, @font-face, semantic
+   type classes). Everything resolves through the import below.
+   ============================================================ */
+@import url('colors_and_type.css');

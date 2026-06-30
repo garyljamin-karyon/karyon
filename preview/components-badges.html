@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Badges & Pills" subtitle="Gradient, status & outline chips" viewport="700x110" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--font-sans); background: var(--surface-2); color: var(--fg-1); padding: 24px; -webkit-font-smoothing: antialiased; }
+  .btn { font-family:var(--font-sans); font-weight:700; font-size:14.5px; border:none; cursor:pointer; padding:12px 24px; border-radius:var(--r-pill); transition:.2s; }
+  
+  .wrap { display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  .badge { font-size:12px; font-weight:700; padding:6px 14px; border-radius:var(--r-pill); letter-spacing:.02em; }
+  .b-grad { background:var(--grad-green-blue); color:#fff; }
+  .b-green { background:rgba(40,229,147,.16); color:#0c7a4f; }
+  .b-blue { background:rgba(40,101,221,.12); color:var(--k-royal); }
+  .b-navy { background:var(--k-navy); color:#fff; }
+  .b-out { background:#fff; color:var(--k-ocean); box-shadow:inset 0 0 0 1.5px var(--border-2); }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge b-grad">AI Powered</span>
+  <span class="badge b-green">● Healthy</span>
+  <span class="badge b-blue">Beta</span>
+  <span class="badge b-navy">Clinical</span>
+  <span class="badge b-out">v2.4</span>
+</div></body></html>

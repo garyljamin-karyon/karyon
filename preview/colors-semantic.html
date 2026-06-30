@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Colors" name="Status Colors" subtitle="Success, info, warning, danger" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--surface-2);
+    color: var(--fg-1);
+    padding: 22px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .swatch-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .sw { flex: 1 1 0; min-width: 84px; border-radius: var(--r-md); overflow: hidden; box-shadow: var(--shadow-sm); background: #fff; }
+  .sw .chip { height: 64px; }
+  .sw .meta { padding: 8px 10px; }
+  .sw .name { font-size: 12.5px; font-weight: 700; color: var(--fg-1); }
+  .sw .hex { font-size: 11.5px; color: var(--fg-3); font-weight: 600; letter-spacing: .02em; }
+  
+</style>
+</head>
+<body>
+<div class="swatch-row">
+  <div class="sw"><div class="chip" style="background:#119e63"></div><div class="meta"><div class="name">Success</div><div class="hex">#119e63</div></div></div>
+  <div class="sw"><div class="chip" style="background:#2865DD"></div><div class="meta"><div class="name">Info</div><div class="hex">#2865DD</div></div></div>
+  <div class="sw"><div class="chip" style="background:#e8a33d"></div><div class="meta"><div class="name">Warning</div><div class="hex">#e8a33d</div></div></div>
+  <div class="sw"><div class="chip" style="background:#e0556b"></div><div class="meta"><div class="name">Danger</div><div class="hex">#e0556b</div></div></div>
+</div></body></html>

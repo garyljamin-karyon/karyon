@@ -1,0 +1,345 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "export/karyon-bio-site/karyon-site/**",
+              "karyon-site/**",
+              "livertwin-site/**",
+              "slides/**",
+              "ui_kits/karyon-website/**",
+              "ui_kits/livaid/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Gotham Pro|Gotham|Montserrat))/i]",
+        "message": "Font not provided by the design system. Available: Gotham Pro, Gotham, Montserrat."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|onClick|children|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, onClick, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|green|outline|onDark|ghostDark)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'green' | 'outline' | 'onDark' | 'ghostDark'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:md|lg)$/]",
+        "message": "<Button> size must be one of 'md' | 'lg'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Composer'] > JSXAttribute > JSXIdentifier[name!=/^(?:onSend|disabled|key|ref|className|style|children)$/]",
+        "message": "<Composer> doesn't accept that prop. Declared props: onSend, disabled."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Mascot'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|glow|key|ref|className|style|children)$/]",
+        "message": "<Mascot> doesn't accept that prop. Declared props: size, glow."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Message'] > JSXAttribute > JSXIdentifier[name!=/^(?:role|children|key|ref|className|style|children)$/]",
+        "message": "<Message> doesn't accept that prop. Declared props: role, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Message'] > JSXAttribute[name.name='role'] > Literal[value!=/^(?:user|bot)$/]",
+        "message": "<Message> role must be one of 'user' | 'bot'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NavBar'] > JSXAttribute > JSXIdentifier[name!=/^(?:onNav|active|key|ref|className|style|children)$/]",
+        "message": "<NavBar> doesn't accept that prop. Declared props: onNav, active."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Slide'] > JSXAttribute > JSXIdentifier[name!=/^(?:bg|label|children|key|ref|className|style|children)$/]",
+        "message": "<Slide> doesn't accept that prop. Declared props: bg, label, children."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Button": {
+        "replaces": []
+      },
+      "ClosingSlide": {
+        "replaces": []
+      },
+      "Composer": {
+        "replaces": []
+      },
+      "ContentSlide": {
+        "replaces": []
+      },
+      "CtaBanner": {
+        "replaces": []
+      },
+      "FeatureGrid": {
+        "replaces": []
+      },
+      "Footer": {
+        "replaces": []
+      },
+      "Hero": {
+        "replaces": []
+      },
+      "Mascot": {
+        "replaces": []
+      },
+      "Message": {
+        "replaces": []
+      },
+      "NavBar": {
+        "replaces": []
+      },
+      "PlatformSection": {
+        "replaces": []
+      },
+      "QuoteSlide": {
+        "replaces": []
+      },
+      "SectionSlide": {
+        "replaces": []
+      },
+      "Sidebar": {
+        "replaces": []
+      },
+      "Slide": {
+        "replaces": []
+      },
+      "TitleSlide": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--border-1",
+      "--border-2",
+      "--danger",
+      "--fg-1",
+      "--fg-2",
+      "--fg-3",
+      "--fg-accent",
+      "--fg-brand",
+      "--fg-invert",
+      "--focus-ring",
+      "--font-display",
+      "--font-sans",
+      "--fs-body",
+      "--fs-caption",
+      "--fs-display",
+      "--fs-h1",
+      "--fs-h2",
+      "--fs-h3",
+      "--fs-h4",
+      "--fs-lead",
+      "--fs-overline",
+      "--fs-small",
+      "--fw-black",
+      "--fw-bold",
+      "--fw-light",
+      "--fw-medium",
+      "--fw-regular",
+      "--fw-semibold",
+      "--grad-brand",
+      "--grad-brand-soft",
+      "--grad-deep",
+      "--grad-green-blue",
+      "--grad-icon",
+      "--gray-100",
+      "--gray-200",
+      "--gray-300",
+      "--gray-400",
+      "--gray-50",
+      "--gray-500",
+      "--gray-600",
+      "--gray-700",
+      "--gray-900",
+      "--info",
+      "--k-blue",
+      "--k-blue-100",
+      "--k-blue-200",
+      "--k-blue-300",
+      "--k-cyan",
+      "--k-green",
+      "--k-green-100",
+      "--k-green-200",
+      "--k-green-300",
+      "--k-indigo",
+      "--k-navy",
+      "--k-ocean",
+      "--k-royal",
+      "--k-teal",
+      "--lh-normal",
+      "--lh-relaxed",
+      "--lh-snug",
+      "--lh-tight",
+      "--r-lg",
+      "--r-md",
+      "--r-pill",
+      "--r-sm",
+      "--r-xl",
+      "--r-xs",
+      "--shadow-brand",
+      "--shadow-green",
+      "--shadow-lg",
+      "--shadow-md",
+      "--shadow-sm",
+      "--shadow-xs",
+      "--sp-1",
+      "--sp-2",
+      "--sp-3",
+      "--sp-4",
+      "--sp-5",
+      "--sp-6",
+      "--sp-7",
+      "--sp-8",
+      "--sp-9",
+      "--success",
+      "--surface-1",
+      "--surface-2",
+      "--surface-3",
+      "--surface-dark",
+      "--surface-deep",
+      "--tracking-normal",
+      "--tracking-overline",
+      "--tracking-tight",
+      "--tracking-wide",
+      "--warning",
+      "--white"
+    ],
+    "tokenKinds": {
+      "--k-cyan": "color",
+      "--k-teal": "color",
+      "--k-ocean": "color",
+      "--k-navy": "color",
+      "--k-indigo": "color",
+      "--k-blue": "color",
+      "--k-green": "color",
+      "--k-royal": "color",
+      "--k-green-100": "color",
+      "--k-green-200": "color",
+      "--k-green-300": "color",
+      "--k-blue-100": "color",
+      "--k-blue-200": "color",
+      "--k-blue-300": "color",
+      "--grad-brand": "color",
+      "--grad-brand-soft": "color",
+      "--grad-green-blue": "color",
+      "--grad-deep": "color",
+      "--grad-icon": "color",
+      "--white": "color",
+      "--gray-50": "color",
+      "--gray-100": "color",
+      "--gray-200": "color",
+      "--gray-300": "color",
+      "--gray-400": "color",
+      "--gray-500": "color",
+      "--gray-600": "color",
+      "--gray-700": "color",
+      "--gray-900": "color",
+      "--fg-1": "color",
+      "--fg-2": "color",
+      "--fg-3": "color",
+      "--fg-invert": "color",
+      "--fg-brand": "color",
+      "--fg-accent": "color",
+      "--surface-1": "color",
+      "--surface-2": "color",
+      "--surface-3": "color",
+      "--surface-dark": "color",
+      "--surface-deep": "color",
+      "--border-1": "color",
+      "--border-2": "color",
+      "--focus-ring": "color",
+      "--success": "color",
+      "--info": "color",
+      "--warning": "color",
+      "--danger": "color",
+      "--font-sans": "font",
+      "--font-display": "font",
+      "--fw-light": "font",
+      "--fw-regular": "font",
+      "--fw-medium": "font",
+      "--fw-semibold": "font",
+      "--fw-bold": "font",
+      "--fw-black": "font",
+      "--fs-display": "spacing",
+      "--fs-h1": "spacing",
+      "--fs-h2": "spacing",
+      "--fs-h3": "spacing",
+      "--fs-h4": "spacing",
+      "--fs-lead": "spacing",
+      "--fs-body": "spacing",
+      "--fs-small": "spacing",
+      "--fs-caption": "spacing",
+      "--fs-overline": "spacing",
+      "--lh-tight": "font",
+      "--lh-snug": "font",
+      "--lh-normal": "font",
+      "--lh-relaxed": "font",
+      "--tracking-tight": "font",
+      "--tracking-normal": "font",
+      "--tracking-wide": "font",
+      "--tracking-overline": "font",
+      "--r-xs": "spacing",
+      "--r-sm": "spacing",
+      "--r-md": "spacing",
+      "--r-lg": "spacing",
+      "--r-xl": "spacing",
+      "--r-pill": "spacing",
+      "--sp-1": "spacing",
+      "--sp-2": "spacing",
+      "--sp-3": "spacing",
+      "--sp-4": "spacing",
+      "--sp-5": "spacing",
+      "--sp-6": "spacing",
+      "--sp-7": "spacing",
+      "--sp-8": "spacing",
+      "--sp-9": "spacing",
+      "--shadow-xs": "shadow",
+      "--shadow-sm": "shadow",
+      "--shadow-md": "shadow",
+      "--shadow-lg": "shadow",
+      "--shadow-brand": "shadow",
+      "--shadow-green": "shadow"
+    },
+    "fontFamilies": [
+      "Gotham",
+      "Gotham Pro",
+      "Montserrat"
+    ]
+  }
+}

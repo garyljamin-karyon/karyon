@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Colors" name="Secondary Blues" subtitle="Cyan, teal, ocean, bright blue" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--surface-2);
+    color: var(--fg-1);
+    padding: 22px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .swatch-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .sw { flex: 1 1 0; min-width: 84px; border-radius: var(--r-md); overflow: hidden; box-shadow: var(--shadow-sm); background: #fff; }
+  .sw .chip { height: 64px; }
+  .sw .meta { padding: 8px 10px; }
+  .sw .name { font-size: 12.5px; font-weight: 700; color: var(--fg-1); }
+  .sw .hex { font-size: 11.5px; color: var(--fg-3); font-weight: 600; letter-spacing: .02em; }
+  
+</style>
+</head>
+<body>
+<div class="swatch-row">
+  <div class="sw"><div class="chip" style="background:#2AC8DD"></div><div class="meta"><div class="name">Bright Cyan</div><div class="hex">#2AC8DD</div></div></div>
+  <div class="sw"><div class="chip" style="background:#0D919B"></div><div class="meta"><div class="name">Teal</div><div class="hex">#0D919B</div></div></div>
+  <div class="sw"><div class="chip" style="background:#1970A5"></div><div class="meta"><div class="name">Ocean Blue</div><div class="hex">#1970A5</div></div></div>
+  <div class="sw"><div class="chip" style="background:#2865DD"></div><div class="meta"><div class="name">Bright Blue</div><div class="hex">#2865DD</div></div></div>
+</div></body></html>

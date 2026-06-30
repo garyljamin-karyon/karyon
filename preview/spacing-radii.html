@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Spacing" name="Corner Radii" subtitle="4 → pill scale" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--font-sans); background: var(--surface-2); color: var(--fg-1); padding: 24px; -webkit-font-smoothing: antialiased; }
+  
+  .radii { display:flex; gap:14px; align-items:flex-end; flex-wrap:wrap; }
+  .rbox { text-align:center; }
+  .rbox .b { width:72px; height:60px; background:var(--grad-brand-soft); box-shadow:var(--shadow-sm); }
+  .rbox .l { font-size:11px; color:var(--fg-2); font-weight:700; margin-top:7px; }
+
+</style>
+</head>
+<body>
+<div class="radii">
+  <div class="rbox"><div class="b" style="border-radius:4px"></div><div class="l">xs · 4</div></div>
+  <div class="rbox"><div class="b" style="border-radius:8px"></div><div class="l">sm · 8</div></div>
+  <div class="rbox"><div class="b" style="border-radius:12px"></div><div class="l">md · 12</div></div>
+  <div class="rbox"><div class="b" style="border-radius:18px"></div><div class="l">lg · 18</div></div>
+  <div class="rbox"><div class="b" style="border-radius:28px"></div><div class="l">xl · 28</div></div>
+  <div class="rbox"><div class="b" style="border-radius:999px"></div><div class="l">pill</div></div>
+</div></body></html>

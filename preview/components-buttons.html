@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Buttons" subtitle="Primary, gradient, green, outline, ghost" viewport="700x120" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--font-sans); background: var(--surface-2); color: var(--fg-1); padding: 24px; -webkit-font-smoothing: antialiased; }
+  .btn { font-family:var(--font-sans); font-weight:700; font-size:14.5px; border:none; cursor:pointer; padding:12px 24px; border-radius:var(--r-pill); transition:.2s; }
+  
+  .wrap { display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+  .b-primary { background:var(--k-royal); color:#fff; box-shadow:var(--shadow-sm); }
+  .b-grad { background:var(--grad-brand); color:#fff; box-shadow:var(--shadow-brand); }
+  .b-green { background:var(--k-green); color:#063d28; box-shadow:var(--shadow-green); }
+  .b-outline { background:#fff; color:var(--k-royal); box-shadow:inset 0 0 0 1.5px var(--k-royal); }
+  .b-ghost { background:transparent; color:var(--k-royal); }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <button class="btn b-primary">Primary</button>
+  <button class="btn b-grad">Get Started</button>
+  <button class="btn b-green">Download Now</button>
+  <button class="btn b-outline">Learn More</button>
+  <button class="btn b-ghost">Skip</button>
+</div></body></html>

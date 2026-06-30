@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Cards" subtitle="Light & dark gradient cards" viewport="700x200" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--font-sans); background: var(--surface-2); color: var(--fg-1); padding: 24px; -webkit-font-smoothing: antialiased; }
+  .btn { font-family:var(--font-sans); font-weight:700; font-size:14.5px; border:none; cursor:pointer; padding:12px 24px; border-radius:var(--r-pill); transition:.2s; }
+  
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .card { background:#fff; border:1px solid var(--border-1); border-radius:var(--r-lg); padding:20px; box-shadow:var(--shadow-md); }
+  .card img { width:40px; height:40px; }
+  .card h4 { margin:12px 0 6px; font-size:16px; font-weight:700; color:var(--fg-1); }
+  .card p { margin:0; font-size:13px; line-height:1.5; color:var(--fg-2); }
+  .card.dark { background:var(--grad-deep); border:none; color:#fff; }
+  .card.dark h4 { color:#fff; } .card.dark p { color:rgba(255,255,255,.78); }
+
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="card">
+    <img src="../assets/icons/data-pie.png" alt="">
+    <h4>Diagnostics</h4>
+    <p>AI-driven analysis for early, accurate liver disease detection.</p>
+  </div>
+  <div class="card dark">
+    <img src="../assets/icons/health-heart.png" alt="">
+    <h4>Personalized Care</h4>
+    <p>Treatment strategies tailored to each patient's data.</p>
+  </div>
+</div></body></html>

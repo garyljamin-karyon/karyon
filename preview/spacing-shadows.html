@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Spacing" name="Elevation / Shadows" subtitle="Cool blue-tinted shadow scale + glows" viewport="700x140" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--font-sans); background: var(--surface-2); color: var(--fg-1); padding: 24px; -webkit-font-smoothing: antialiased; }
+  
+  .shadows { display:flex; gap:22px; flex-wrap:wrap; padding:6px 4px 12px; }
+  .scard { width:96px; height:64px; background:#fff; border-radius:var(--r-md); display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:var(--fg-3); }
+
+</style>
+</head>
+<body>
+<div class="shadows">
+  <div class="scard" style="box-shadow:var(--shadow-xs)">xs</div>
+  <div class="scard" style="box-shadow:var(--shadow-sm)">sm</div>
+  <div class="scard" style="box-shadow:var(--shadow-md)">md</div>
+  <div class="scard" style="box-shadow:var(--shadow-lg)">lg</div>
+  <div class="scard" style="box-shadow:var(--shadow-brand)">brand</div>
+  <div class="scard" style="box-shadow:var(--shadow-green)">green</div>
+</div></body></html>

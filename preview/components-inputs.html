@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Components" name="Form Inputs" subtitle="Default & focused fields" viewport="700x200" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: var(--font-sans); background: var(--surface-2); color: var(--fg-1); padding: 24px; -webkit-font-smoothing: antialiased; }
+  .btn { font-family:var(--font-sans); font-weight:700; font-size:14.5px; border:none; cursor:pointer; padding:12px 24px; border-radius:var(--r-pill); transition:.2s; }
+  
+  .col { display:flex; flex-direction:column; gap:14px; max-width:380px; }
+  .field label { display:block; font-size:12px; font-weight:700; color:var(--fg-2); margin-bottom:6px; letter-spacing:.02em; }
+  .field input { width:100%; padding:11px 14px; border:1px solid var(--border-2); border-radius:var(--r-sm); font-family:var(--font-sans); font-size:14px; color:var(--fg-1); outline:none; transition:.18s; background:#fff; }
+  .field input:focus { border-color:var(--k-blue); box-shadow:0 0 0 3px var(--focus-ring); }
+  .field.f2 input { border-color:var(--k-blue); box-shadow:0 0 0 3px var(--focus-ring); }
+
+</style>
+</head>
+<body>
+<div class="col">
+  <div class="field"><label>Email</label><input value="srinivas@karyon.bio"></div>
+  <div class="field f2"><label>Patient ID (focused)</label><input value="Pat_433577"></div>
+</div></body></html>

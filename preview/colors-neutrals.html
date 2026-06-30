@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<!-- @dsCard group="Colors" name="Neutrals" subtitle="Cool, blue-tinted gray scale" viewport="700x150" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--surface-2);
+    color: var(--fg-1);
+    padding: 22px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .swatch-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .sw { flex: 1 1 0; min-width: 84px; border-radius: var(--r-md); overflow: hidden; box-shadow: var(--shadow-sm); background: #fff; }
+  .sw .chip { height: 64px; }
+  .sw .meta { padding: 8px 10px; }
+  .sw .name { font-size: 12.5px; font-weight: 700; color: var(--fg-1); }
+  .sw .hex { font-size: 11.5px; color: var(--fg-3); font-weight: 600; letter-spacing: .02em; }
+  
+</style>
+</head>
+<body>
+<div class="swatch-row" style="gap:10px;">
+  <div class="sw"><div class="chip" style="background:#f5f8fb;border-bottom:1px solid #e6ecf3"></div><div class="meta"><div class="name">Gray 50</div><div class="hex">#f5f8fb</div></div></div>
+  <div class="sw"><div class="chip" style="background:#dde5ee"></div><div class="meta"><div class="name">Gray 200</div><div class="hex">#dde5ee</div></div></div>
+  <div class="sw"><div class="chip" style="background:#64748b"></div><div class="meta"><div class="name">Gray 500</div><div class="hex">#64748b</div></div></div>
+  <div class="sw"><div class="chip" style="background:#2f3b4d"></div><div class="meta"><div class="name">Gray 700</div><div class="hex">#2f3b4d</div></div></div>
+  <div class="sw"><div class="chip" style="background:#0f1b30"></div><div class="meta"><div class="name">Gray 900</div><div class="hex">#0f1b30</div></div></div>
+</div></body></html>
